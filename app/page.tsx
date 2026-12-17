@@ -44,7 +44,7 @@ async function carregarFeed(): Promise<{ posts: Post[]; meuId: string | null }> 
 
   const { data } = await supabase
     .from("posts")
-    .select("*, profiles(*), likes(user_id), comments(id)")
+    .select("*, profiles!posts_author_id_fkey(*), likes(user_id), comments(id)")
     .order("created_at", { ascending: false })
     .limit(50);
 
