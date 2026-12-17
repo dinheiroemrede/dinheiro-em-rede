@@ -18,7 +18,7 @@ export const EBOOKS: Ebook[] = [
       "Como separar as finanças pessoais das do negócio, controlar o fluxo de caixa, precificar sem achismo e lidar com o DAS sem susto. Inclui planilha bônus.",
     capa: "/capas/dinheiro-organizado.jpg",
     link: "https://go.hotmart.com/X108913817R",
-    preco: "R$ 27,00",
+    preco: "R$ 19,90",
     precoAntigo: "R$ 47,00",
   },
   {
@@ -29,7 +29,7 @@ export const EBOOKS: Ebook[] = [
       "Plano prático de 30 dias para organizar o orçamento pessoal e familiar, negociar dívidas e começar a guardar dinheiro. Inclui planilha bônus.",
     capa: "/capas/orcamento-sem-aperto.jpg",
     link: "https://go.hotmart.com/G108926002O",
-    preco: "R$ 27,00",
+    preco: "R$ 19,90",
     precoAntigo: "R$ 47,00",
   },
   {
@@ -40,7 +40,7 @@ export const EBOOKS: Ebook[] = [
       "Como montar a reserva de emergência e dar os primeiros passos nos investimentos, com exemplos em reais e simulador de aportes na planilha bônus.",
     capa: "/capas/primeiros-investimentos.jpg",
     link: "https://go.hotmart.com/H108947822A",
-    preco: "R$ 27,00",
+    preco: "R$ 19,90",
     precoAntigo: "R$ 47,00",
   },
   {
@@ -51,7 +51,7 @@ export const EBOOKS: Ebook[] = [
       "Como escolher, precificar e começar uma renda extra com pouco investimento, transformando o dinheiro extra em reserva. Inclui planilha bônus.",
     capa: "/capas/renda-extra-na-pratica.jpg",
     link: "https://go.hotmart.com/R108978548W",
-    preco: "R$ 27,00",
+    preco: "R$ 19,90",
     precoAntigo: "R$ 47,00",
   },
   {
@@ -62,7 +62,7 @@ export const EBOOKS: Ebook[] = [
       "Catálogo, mensagens prontas, atendimento rápido e pagamento sem atrito para vender pelo WhatsApp sem gastar com anúncio. Inclui planilha bônus.",
     capa: "/capas/vendas-pelo-whatsapp.jpg",
     link: "https://go.hotmart.com/F108997869A",
-    preco: "R$ 27,00",
+    preco: "R$ 19,90",
     precoAntigo: "R$ 47,00",
   },
 ];
