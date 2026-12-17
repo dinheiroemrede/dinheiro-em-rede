@@ -21,7 +21,7 @@ export default async function PerfilPublicoPage({
   const { data: auth } = await supabase.auth.getUser();
   const { data } = await supabase
     .from("posts")
-    .select("*, profiles(*), likes(user_id), comments(id)")
+    .select("*, profiles!posts_author_id_fkey(*), likes(user_id), comments(id)")
     .eq("author_id", (perfil as Profile).id)
     .order("created_at", { ascending: false })
     .limit(50);
