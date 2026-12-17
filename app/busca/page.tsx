@@ -17,7 +17,7 @@ export default function BuscaPage() {
     const supabase = createClient();
     const q = `%${termo.trim()}%`;
     const [{ data: p }, { data: u }] = await Promise.all([
-      supabase.from("posts").select("*, profiles(*), likes(user_id), comments(id)")
+      supabase.from("posts").select("*, profiles!posts_author_id_fkey(*), likes(user_id), comments(id)")
         .ilike("content", q).order("created_at", { ascending: false }).limit(30),
       supabase.from("profiles").select("*")
         .or(`username.ilike.${q},display_name.ilike.${q}`).limit(20),
