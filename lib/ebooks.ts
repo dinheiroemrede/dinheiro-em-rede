@@ -11,6 +11,17 @@ export type Ebook = {
 
 export const EBOOKS: Ebook[] = [
   {
+    slug: "combo-6-ebooks",
+    titulo: "Combo Dinheiro em Rede: 6 E-books de Finanças",
+    subtitulo: "Os 6 e-books + 6 planilhas bônus num pacote só",
+    descricao:
+      "Dinheiro Organizado, Orçamento sem Aperto, Primeiros Investimentos, Renda Extra na Prática, Vendas pelo WhatsApp e Livre do Cartão de Crédito, com as 6 planilhas bônus e garantia de 7 dias.",
+    capa: "/capas/combo-6-ebooks.jpg",
+    link: "https://go.hotmart.com/S109073558E",
+    preco: "R$ 37,90",
+    precoAntigo: "R$ 119,40",
+  },
+  {
     slug: "dinheiro-organizado",
     titulo: "Dinheiro Organizado para Autônomos e MEIs",
     subtitulo: "Separe o dinheiro do negócio e saiba quanto você realmente ganha",
@@ -62,6 +73,17 @@ export const EBOOKS: Ebook[] = [
       "Catálogo, mensagens prontas, atendimento rápido e pagamento sem atrito para vender pelo WhatsApp sem gastar com anúncio. Inclui planilha bônus.",
     capa: "/capas/vendas-pelo-whatsapp.jpg",
     link: "https://go.hotmart.com/F108997869A",
+    preco: "R$ 19,90",
+    precoAntigo: "R$ 47,00",
+  },
+  {
+    slug: "livre-do-cartao-de-credito",
+    titulo: "Livre do Cartão de Crédito",
+    subtitulo: "Saia do rotativo, negocie a fatura e nunca mais pague o mínimo",
+    descricao:
+      "Plano de 30 dias para sair do rotativo, roteiros prontos de negociação com o banco e simulador rotativo x negociação na planilha bônus.",
+    capa: "/capas/livre-do-cartao-de-credito.jpg",
+    link: "https://go.hotmart.com/H109046469N",
     preco: "R$ 19,90",
     precoAntigo: "R$ 47,00",
   },
