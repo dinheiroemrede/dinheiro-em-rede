@@ -26,7 +26,7 @@ const BOAS_VINDAS: Post[] = [
     id: "welcome-2",
     author_id: "equipe",
     content:
-      "Na aba E-books você encontra nossos 5 guias práticos por R$ 27,00 no lançamento, com planilha bônus e garantia de 7 dias. Na aba Afiliados, dá para ganhar 50% de comissão divulgando. Bora organizar o dinheiro juntos! 💰",
+      "Na aba E-books você encontra nossos 6 guias práticos por R$ 19,90 cada — ou o combo com os 6 + 6 planilhas bônus por R$ 37,90 — com garantia de 7 dias. Na aba Afiliados, dá para ganhar 50% de comissão divulgando. Bora organizar o dinheiro juntos! 💰",
     created_at: new Date().toISOString(),
     profiles: {
       id: "equipe", username: "equipe", display_name: "Leandro (equipe)",
